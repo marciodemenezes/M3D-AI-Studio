@@ -1,0 +1,100 @@
+M.3D AI Studio   /   1.0
+
+————————————————————————————————————————————
+Português (Brasil)
+
+TERMO DE USO ACADÊMICO — LEIA ANTES DE USAR
+
+M.3D AI Studio — Versão 1.0
+Copyright © 2026 Márcio de Menezes. Todos os direitos reservados.
+Licença Proprietária de Uso Exclusivo Acadêmico e Pesquisa (Sem Fins Lucrativos).
+
+Este software é disponibilizado exclusivamente para pesquisa acadêmica e científica não comercial. Seu uso depende de aceitação dos presentes termos, observada a legislação aplicável.
+
+Ao aceitar, o usuário declara que:
+
+1. NÃO utilizará o programa em nome de, ou em benefício de, empresa ou outra entidade com fins lucrativos, inclusive para pesquisa e desenvolvimento internos, sem autorização escrita do titular.
+
+2. NÃO copiará, modificará, fará engenharia reversa ou utilizará partes protegidas do código ou de sua implementação para criar produtos, serviços ou sistemas concorrentes, observadas as ressalvas sobre a legislação aplicável e as licenças de terceiros indicadas abaixo.
+
+3. NÃO redistribuirá, venderá, alugará, sublicenciará, disponibilizará comercialmente ou explorará o software para obtenção de lucro sem autorização escrita do titular.
+
+4. Utilizará o software somente para finalidades acadêmicas e científicas não comerciais e indicará a autoria original em trabalhos que descrevam o uso do programa.
+
+As restrições desta licença, inclusive as da cláusula 2, aplicam-se apenas aos componentes proprietários do M.3D AI Studio. Não limitam direitos que não possam ser afastados por contrato segundo a legislação aplicável, nem os direitos concedidos pelas licenças de terceiros. Na medida exigida pela GNU Lesser General Public License (LGPL) aplicável, é permitido modificar a obra combinada para uso próprio e realizar engenharia reversa para depurar essas modificações. Em caso de conflito, prevalece a licença do respectivo componente de terceiros quanto a esse componente. Consulte os avisos e as referências às fontes em THIRD_PARTY_NOTICES.md.
+
+Este termo não impede cópias de segurança, observação, estudo, testes ou atos de interoperabilidade expressamente permitidos por lei. Não confere ao titular propriedade sobre dados e resultados científicos produzidos pelo usuário. Bibliotecas, modelos e componentes de terceiros permanecem sujeitos às respectivas licenças.
+
+O M.3D AI Studio é um software experimental de pesquisa, não validado para decisões clínicas autônomas. A revisão dos landmarks e a interpretação dos resultados são responsabilidade do pesquisador.
+
+Se não concordar, escolha «Recusar e Sair».
+
+Os componentes Microsoft Visual C++ Runtime incluídos são de propriedade da Microsoft e permanecem sujeitos aos termos de redistribuição aplicáveis. Ao aceitar este termo, o usuário concorda em utilizá-los como componentes do M.3D AI Studio, preservar os respectivos avisos e não os modificar, distribuir separadamente, sublicenciar ou realizar engenharia reversa sobre eles, salvo na medida permitida pelos termos da Microsoft ou por direitos que a legislação aplicável não permita restringir. Nenhum direito autônomo sobre esses componentes é concedido pelo M.3D AI Studio. A Microsoft não endossa nem oferece suporte ao M.3D AI Studio. Esta disposição é específica dos componentes Microsoft e não reduz quaisquer direitos conferidos pelas licenças de outros componentes de terceiros nem por lei.
+
+Na medida permitida pela legislação aplicável, o usuário não deve contornar limitações técnicas dos componentes Microsoft que os restrinjam a determinados usos. Os componentes Microsoft são fornecidos no estado em que se encontram (as is), sem garantias adicionais oferecidas pela Microsoft, e a responsabilidade da Microsoft é limitada conforme os termos aplicáveis e os direitos inderrogáveis do usuário. Nenhuma disposição limita direitos cuja exclusão a lei não permita.
+
+————————————————————————————————————————————
+English (US)
+
+ACADEMIC USE AGREEMENT — READ BEFORE USE
+
+M.3D AI Studio — Version 1.0
+Copyright © 2026 Márcio de Menezes. All rights reserved.
+Proprietary License for Exclusive Academic and Non-Commercial Research Use.
+
+This software is made available solely for non-commercial academic and scientific research. Use requires acceptance of these terms, subject to applicable law.
+
+By accepting, the user declares that they will:
+
+1. NOT use the software on behalf of or for the benefit of a for-profit company or other for-profit entity, including internal research and development, without written authorization from the rights holder.
+
+2. NOT copy, modify, reverse engineer, or use protected portions of the source code or implementation to create competing products, services or systems, subject to the exceptions for applicable law and third-party licenses set out below.
+
+3. NOT redistribute, sell, rent, sublicense, commercially provide, or commercially exploit the software without written authorization from the rights holder.
+
+4. Use the software only for non-commercial academic and scientific purposes and credit its original authorship in publications describing its use.
+
+The restrictions in this license, including those in Section 2, apply only to the proprietary components of M.3D AI Studio. They do not limit rights that cannot be waived by contract under applicable law or rights granted by third-party licenses. To the extent required by the applicable GNU Lesser General Public License (LGPL), you may modify the combined work for your own use and reverse engineer it to debug those modifications. In the event of a conflict, the third-party license governs the corresponding component. See THIRD_PARTY_NOTICES.md for notices and source code references.
+
+These terms do not prevent backups, observation, study, testing, or interoperability acts expressly allowed by law. They do not grant the rights holder ownership of scientific data or results generated by users. Third-party libraries, models and components remain subject to their own licenses.
+
+M.3D AI Studio is experimental research software and has not been validated for autonomous clinical decisions. Researchers are responsible for reviewing landmarks and interpreting results.
+
+If you disagree, choose «Decline and Exit».
+
+The included Microsoft Visual C++ Runtime components are owned by Microsoft and remain subject to the applicable redistribution terms. By accepting this agreement, the user agrees to use them as components of M.3D AI Studio, preserve their notices, and not modify, distribute separately, sublicense or reverse engineer them, except to the extent permitted by Microsoft's terms or rights that cannot be restricted under applicable law. M.3D AI Studio grants no independent rights to these components. Microsoft does not endorse or support M.3D AI Studio. This provision applies specifically to the Microsoft components and does not diminish rights granted by other third-party licenses or by law.
+
+To the extent permitted by applicable law, the user must not circumvent technical limitations in the Microsoft components that restrict their use. Microsoft components are provided as is, without additional warranties from Microsoft, and Microsoft's liability is limited subject to applicable terms and non-waivable user rights. Nothing limits rights that cannot lawfully be waived.
+
+————————————————————————————————————————————
+Italiano
+
+CONDIZIONI D’USO ACCADEMICO — LEGGERE PRIMA DELL’USO
+
+M.3D AI Studio — Versione 1.0
+Copyright © 2026 Márcio de Menezes. Tutti i diritti riservati.
+Licenza proprietaria per uso esclusivamente accademico e di ricerca non commerciale.
+
+Il software è destinato esclusivamente alla ricerca accademica e scientifica senza fini di lucro. Per utilizzarlo è necessario accettare queste condizioni, nel rispetto della normativa applicabile.
+
+Accettando, l’utente si impegna a:
+
+1. NON utilizzare il software per conto o a beneficio di imprese o altri enti a scopo di lucro, nemmeno per attività interne di ricerca e sviluppo, senza l’autorizzazione scritta del titolare dei diritti.
+
+2. NON copiare, modificare, sottoporre a ingegneria inversa o utilizzare parti protette del codice sorgente o dell’implementazione per creare prodotti, servizi o sistemi concorrenti, fatte salve le eccezioni relative alla normativa applicabile e alle licenze di terzi indicate di seguito.
+
+3. NON ridistribuire, vendere, noleggiare, concedere in sublicenza, fornire a titolo commerciale o sfruttare commercialmente il software senza l’autorizzazione scritta del titolare dei diritti.
+
+4. Utilizzare il software solo per fini accademici e scientifici non commerciali e citarne l’autore originale nelle pubblicazioni che ne descrivono l’uso.
+
+Le restrizioni della presente licenza, comprese quelle della clausola 2, si applicano esclusivamente ai componenti proprietari di M.3D AI Studio. Non limitano i diritti inderogabili per contratto ai sensi della normativa applicabile né quelli concessi dalle licenze di terzi. Nella misura richiesta dalla GNU Lesser General Public License (LGPL) applicabile, è consentito modificare l’opera combinata per uso proprio ed effettuare operazioni di ingegneria inversa per il debug di tali modifiche. In caso di conflitto, per il componente di terzi prevale la relativa licenza. Per gli avvisi e i riferimenti al codice sorgente, consulta THIRD_PARTY_NOTICES.md.
+
+Queste condizioni non limitano le attività espressamente consentite dalla legge, tra cui le copie di sicurezza, l’osservazione, lo studio, le prove e le operazioni necessarie per l’interoperabilità. Il titolare non acquisisce diritti di proprietà sui dati scientifici o sui risultati prodotti dagli utenti. Le librerie, i modelli e i componenti di terzi restano soggetti alle rispettive licenze.
+
+M.3D AI Studio è un software sperimentale di ricerca. Non è stato convalidato per decisioni cliniche autonome. La verifica dei punti di repere e l’interpretazione dei risultati spettano al ricercatore.
+
+Se non accetti, scegli «Rifiuta ed esci».
+
+I componenti Microsoft Visual C++ Runtime inclusi sono di proprietà di Microsoft e restano soggetti ai relativi termini di ridistribuzione. Accettando il presente accordo, l'utente si impegna a utilizzarli come componenti di M.3D AI Studio, a conservarne le note e a non modificarli, distribuirli separatamente, concederli in sublicenza o sottoporli a ingegneria inversa, salvo quanto consentito dai termini Microsoft o dai diritti inderogabili previsti dalla legge applicabile. M.3D AI Studio non concede diritti autonomi su tali componenti. Microsoft non approva né fornisce supporto a M.3D AI Studio. La presente disposizione si applica specificamente ai componenti Microsoft e non limita i diritti riconosciuti dalle licenze degli altri componenti di terzi o dalla legge.
+
+Nella misura consentita dalla legge applicabile, l'utente non deve aggirare le limitazioni tecniche dei componenti Microsoft che ne limitano l'uso. I componenti Microsoft sono forniti nello stato in cui si trovano (as is), senza ulteriori garanzie di Microsoft, e la responsabilità di Microsoft è limitata secondo i termini applicabili e i diritti inderogabili dell'utente. Nessuna disposizione limita diritti inderogabili per legge.

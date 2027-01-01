@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: |-
+  Ao usar o programa, cite a versão 1.0 (2027) pelo DOI abaixo.
+  If you use this software, please cite version 1.0 (2027) using the DOI below.
+  Se utilizzi il software, cita la versione 1.0 (2027) indicando il DOI riportato di seguito.
+title: "M.3D AI Studio: AI-Assisted 3D Facial Landmark Detection, Anthropometry and Morphometric Analysis"
+type: software
+authors:
+  - family-names: Menezes
+    given-names: Márcio de
+    affiliation: Universidade do Estado do Amazonas
+version: "1.0"
+doi: "10.5281/zenodo.25390359"
+repository-artifact: "https://doi.org/10.5281/zenodo.25390359"
+url: "https://doi.org/10.5281/zenodo.25390359"
+repository: "https://github.com/marciodemenezes/M3D-AI-Studio"
+
+abstract: |-
+  Aplicativo para pesquisa em antropometria facial 3D. Permite identificar e revisar pontos anatômicos, treinar modelos locais e medir distâncias, ângulos e áreas de superfície.
+  Research software for 3D facial anthropometry. Users can detect and review facial landmarks, train models locally, and measure distances, angles, and surface areas.
+  Software per la ricerca in antropometria facciale 3D. Consente di individuare e verificare i punti di repere, addestrare modelli in locale e misurare distanze, angoli e aree superficiali.
+keywords:
+  - 3D facial anthropometry
+  - antropometria facial 3D
+  - antropometria facciale 3D
+  - facial landmarks
+  - morphometry
+  - manual landmarking
+  - experimental landmark calibration
+
+preferred-citation:
+  type: software
+  title: "M.3D AI Studio: AI-Assisted 3D Facial Landmark Detection, Anthropometry and Morphometric Analysis"
+  authors:
+    - family-names: Menezes
+      given-names: Márcio de
+      affiliation: Universidade do Estado do Amazonas
+  year: 2027
+  version: "1.0"
+  doi: "10.5281/zenodo.25390359"
+  url: "https://doi.org/10.5281/zenodo.25390359"
+  publisher:
+    name: Zenodo

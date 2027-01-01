@@ -1,0 +1,21 @@
+# M.3D AI Studio 1.0 | Build R14.6
+Prof. Dr. Márcio de Menezes · Universidade do Estado do Amazonas (UEA)
+
+## Português
+Software experimental para pesquisa em antropometria facial 3D. Suporta modelos TOM, OBJ e STL; identificação, revisão manual e calibração experimental de landmarks, treinamento local, distâncias, ângulos e áreas sobre a malha. Exporta CSV/Excel e scripts Lua para programas externos compatíveis. Não é um dispositivo validado para diagnóstico clínico.
+O programa oferece identificação por modelos locais treinados pelo pesquisador, MediaPipe Face Landmarker com calibração experimental ou marcação manual. O refinamento OpenCV de marcas físicas depende de textura adequada. O examinador deve revisar os pontos na superfície e confirmar as coordenadas antes das medidas. Distâncias são euclidianas; ângulos são definidos por três pontos, sendo o central o vértice; áreas representam a superfície recortada na malha tridimensional, e não a projeção plana. O treinamento personalizado registra configurações, desempenho e participantes; aquisições repetidas devem permanecer no mesmo grupo para evitar vazamento entre treino e avaliação. As variações de câmera não criam novos participantes. Resultados de treino não demonstram generalização. Uso acadêmico e de pesquisa não comercial; não substitui avaliação clínica.
+
+## English
+Experimental research software for 3D facial anthropometry. Supports TOM, OBJ and STL models; landmark detection, manual review and experimental calibration; local training; distances, angles and surface areas on the mesh. Exports CSV/Excel and Lua scripts for compatible external software. It is not validated for autonomous clinical diagnosis.
+Landmarking uses locally trained custom models, MediaPipe Face Landmarker with experimental calibration, or manual placement. OpenCV refinement of physical markers requires appropriate textures. The examiner must review surface landmarks and confirm coordinates before measurement. Distances are Euclidean; angles use three points with the middle point as the vertex; areas are measured on the clipped three-dimensional mesh, not on its planar projection. Custom training records settings, participants and performance; repeated acquisitions should remain in the same partition to prevent leakage between training and evaluation. Camera variation does not create new participants. Training results do not demonstrate generalization. Academic and non-commercial research use only; no substitute for clinical assessment.
+
+## Italiano
+Software sperimentale per la ricerca in antropometria facciale 3D. Supporta modelli TOM, OBJ e STL; individuazione, revisione manuale e calibrazione sperimentale dei punti di repere; addestramento locale; distanze, angoli e aree superficiali sulla mesh. Esporta CSV/Excel e script Lua per software esterni compatibili. Non è validato per la diagnosi clinica autonoma.
+I punti di repere vengono individuati mediante modelli personalizzati addestrati in locale, MediaPipe Face Landmarker con calibrazione sperimentale oppure posizionamento manuale. Il perfezionamento OpenCV delle marcature fisiche richiede texture adeguate. L’esaminatore deve verificare i punti sulla superficie e confermare le coordinate prima delle misure. Le distanze sono euclidee; gli angoli usano tre punti con il punto centrale come vertice; le aree sono misurate sulla mesh tridimensionale ritagliata, non sulla sua proiezione piana. L’addestramento registra le impostazioni, i partecipanti e le prestazioni; le acquisizioni ripetute devono essere nello stesso gruppo per evitare contaminazioni tra addestramento e valutazione. Le variazioni della telecamera non creano nuovi partecipanti. I risultati dell’addestramento non dimostrano la capacità di generalizzazione. Uso accademico e di ricerca non commerciale; non sostituisce la valutazione clinica.
+
+[DOI](https://doi.org/10.5281/zenodo.25390359) · [GitHub](https://github.com/marciodemenezes/M3D-AI-Studio)
+
+
+## Referência · Citation · Citazione
+
+Menezes, M. de. (2027). M.3D AI Studio: AI-Assisted 3D Facial Landmark Detection, Anthropometry and Morphometric Analysis (Version 1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25390359
