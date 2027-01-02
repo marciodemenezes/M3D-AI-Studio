@@ -1,19 +1,23 @@
+[![M.3D AI Studio — illustration of a synthetic facial mesh](M3D_Social.jpg)](https://zenodo.org/records/25390359)
+
 # M.3D AI Studio
 
 **AI-Assisted 3D Facial Landmark Detection, Anthropometry and Morphometric Analysis**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25390359.svg)](https://doi.org/10.5281/zenodo.25390359)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25390359.svg)](https://doi.org/10.5281/zenodo.25390359)  **[Download v1.0 for Windows x64](https://github.com/marciodemenezes/M3D-AI-Studio/releases/tag/v1.0)** · [Zenodo archive](https://zenodo.org/records/25390359#files)
 
-**[Download version 1.0 from Zenodo](https://zenodo.org/records/25390359#files)** · [English](GUIDE.md#en) · [Português](GUIDE.md#pt) · [Italiano](GUIDE.md#it)
+[English](GUIDE.md#en) · [Português](GUIDE.md#pt) · [Italiano](GUIDE.md#it) · [Manuals](#manuals) · [Cite this software](#cite-version-10)
 
-M.3D AI Studio helps researchers locate anatomical landmarks on 3D facial scans, check their positions on the mesh and measure distances, angles and surface areas. Core analysis and model training run locally on Windows x64.
+M.3D AI Studio helps researchers identify anatomical landmarks on 3D facial scans, review their locations on the surface and measure distances, angles and surface areas. You can also train a model locally using your own annotated scans and landmark protocol.
+
+**Free for non-commercial academic research** under the [academic license](LICENCA_EN.txt). The Windows installer includes Python and CPU dependencies. Core analysis works offline. Optional NVIDIA GPU acceleration requires an initial download.
 
 ## Get started
 
-1. Open the [Zenodo file list](https://zenodo.org/records/25390359#files) and download `M3D_AI_Studio_V1.0_Setup.exe`. The installer includes Python and CPU dependencies.
-2. Check the [academic license](LICENCA_EN.txt) and verify the installer checksum below. The installer is unsigned.
-3. Install the application and choose separate folders for the program and your research data.
-4. Open a TOM, OBJ or STL surface. Place landmarks manually or review the suggested points in 3D before measuring.
+1. Open the [v1.0 release](https://github.com/marciodemenezes/M3D-AI-Studio/releases/tag/v1.0). Under **Assets**, choose **`M3D_AI_Studio_V1.0_Setup.exe`**. The automatically generated source archives do not install the application.
+2. Review the license and verify the checksum below. The installer is unsigned.
+3. Install the application with separate folders for the program and your research data. Back up existing data before reinstalling.
+4. Open a TOM, OBJ or STL file. Place landmarks manually or inspect the suggested positions on the 3D surface before measuring.
 
 <details>
 <summary>Verify the Windows installer · SHA-256 · Build R14.6</summary>
@@ -30,14 +34,39 @@ Get-FileHash -Algorithm SHA256 -Path .\M3D_AI_Studio_V1.0_Setup.exe
 
 ## Research workflow
 
-| Task | Tools |
+| Step | What you can do |
 | --- | --- |
-| Identify landmarks | MediaPipe, detection of physical markers on textured scans, locally trained models or manual placement |
-| Review and measure | Interactive 3D editing, Euclidean distances, angles and surface areas on the mesh |
-| Train a model | Custom landmark protocols and locally annotated datasets |
-| Export results | CSV, Excel and Lua scripts for compatible software |
+| Identify landmarks | Use MediaPipe with optional experimental calibration, detect physical markers on textured faces, apply a locally trained model or mark points manually. |
+| Review in 3D | Inspect each point on the mesh and adjust its position before saving the review. |
+| Measure | Calculate straight-line distances, three-point angles and surface areas along the mesh. |
+| Export | Save results in CSV or Excel format, or generate Lua scripts for compatible software. |
 
-**Research use only.** Verify landmark positions manually and evaluate model performance on independent participants. The software has not been validated for autonomous clinical diagnosis.
+<details>
+<summary>Explore three interface examples from the English help guides</summary>
+
+These screenshots show earlier interface layouts. Some labels and the subtitle differ from the current release. The synthetic mesh in the cover illustration is not a measurement result.
+
+### Facial analysis
+
+Select the scan and the analysis method. The preview panels let you compare the initial and reviewed results.
+
+![Facial analysis workspace with file selection and preview panels](analysis26.png)
+
+### Measurements
+
+Select a distance, an angle or a surface area and review the measurement list.
+
+![Measurement controls for distances, angles and surface areas](measure262.png)
+
+### Model training
+
+Choose a dataset and a landmark protocol before setting the training parameters.
+
+![Training workspace showing dataset and protocol selection](train26.png)
+
+</details>
+
+**Research limitations.** Verify landmark positions manually. When evaluating a trained model, keep all scans of each participant in the same data split and test on independent participants. The software has not been validated for autonomous clinical diagnosis.
 
 ## Manuals
 
@@ -48,6 +77,10 @@ Get-FileHash -Algorithm SHA256 -Path .\M3D_AI_Studio_V1.0_Setup.exe
 | Italiano | [Prima analisi](GUIDE.md#it) | [Manuale utente](M3D_AI_Studio_Manual_IT.pdf) | [Licenza](LICENCA_IT.txt) |
 
 [Scientific description](M3D_AI_STUDIO_SCIENTIFIC_DESCRIPTION_PT_EN_IT.md) · [Release notes](CHANGELOG.md)
+
+## Feedback
+
+Use **Send Feedback** in the application to report an issue. Include the build, Windows version and steps to reproduce it. Keep facial scans, names, file paths and participant identifiers out of reports and public posts.
 
 ## Cite version 1.0
 
